@@ -1,0 +1,54 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="Wi49t5k26YHyl-cXqg4n">
+    <mxGraphModel dx="1018" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="p6LM_ivH0SNnlJodnM3h-20" target="p6LM_ivH0SNnlJodnM3h-21" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-20" value="Составление отчетов" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="319" y="190" width="95" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-21" value="Бизнес-аналитик" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="110" y="212.5" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" parent="1" source="p6LM_ivH0SNnlJodnM3h-22" target="p6LM_ivH0SNnlJodnM3h-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-22" value="Excel-файл со списком пациентов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="610" y="150" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-23" value="Файлы пациента в разных форматах" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="610" y="217.5" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="p6LM_ivH0SNnlJodnM3h-23" target="p6LM_ivH0SNnlJodnM3h-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" parent="1" source="p6LM_ivH0SNnlJodnM3h-26" target="p6LM_ivH0SNnlJodnM3h-20" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="317.5" />
+              <mxPoint x="510" y="271.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-26" value="Excel-файл записи к одному специалисту" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="610" y="297.5" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="p6LM_ivH0SNnlJodnM3h-30" target="p6LM_ivH0SNnlJodnM3h-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-30" value="1С Бухгалтерия" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="296.5" y="350" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="p6LM_ivH0SNnlJodnM3h-32" target="p6LM_ivH0SNnlJodnM3h-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6LM_ivH0SNnlJodnM3h-32" value="1С Торговля и склад" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="296.5" y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,51 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="dJ0yLEgGL2yrjDjcUwyh">
+    <mxGraphModel dx="1018" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YFswJSKsIOmMuodChO2K-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" parent="1" source="YFswJSKsIOmMuodChO2K-3" target="YFswJSKsIOmMuodChO2K-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YFswJSKsIOmMuodChO2K-3" value="Сотрудник склада" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="69" y="197" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="YFswJSKsIOmMuodChO2K-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="YFswJSKsIOmMuodChO2K-6" target="YFswJSKsIOmMuodChO2K-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQ5YftJVFmIaRrhlx7GC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="YFswJSKsIOmMuodChO2K-6" target="eQ5YftJVFmIaRrhlx7GC-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YFswJSKsIOmMuodChO2K-6" value="Учет ТМЦ" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="305" y="182" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="YFswJSKsIOmMuodChO2K-7" value="1С Торговля и склад" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="619" y="202" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="eQ5YftJVFmIaRrhlx7GC-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="eQ5YftJVFmIaRrhlx7GC-1" target="YFswJSKsIOmMuodChO2K-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQ5YftJVFmIaRrhlx7GC-1" value="Дешифрование данных" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="450" y="237" width="93" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="eQ5YftJVFmIaRrhlx7GC-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" parent="1" source="eQ5YftJVFmIaRrhlx7GC-2" target="YFswJSKsIOmMuodChO2K-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eQ5YftJVFmIaRrhlx7GC-2" value="Шифрование данных" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="450" y="120" width="93" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="eQ5YftJVFmIaRrhlx7GC-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.875;entryY=0.775;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="eQ5YftJVFmIaRrhlx7GC-1" target="YFswJSKsIOmMuodChO2K-6" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="399" y="337" as="sourcePoint" />
+            <mxPoint x="385" y="247" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="419" y="284" />
+              <mxPoint x="419" y="247" />
+              <mxPoint x="375" y="247" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

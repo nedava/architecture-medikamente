@@ -1,0 +1,46 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="TZwe__daJa4UTHWqm8Bz">
+    <mxGraphModel dx="1018" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TetdGlQqfTXNVN0gGRta-3" value="Бухгалтер" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="88" y="200" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="TetdGlQqfTXNVN0gGRta-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" parent="1" source="jIcI3LoHQ-552VM0ZVMJ-1" target="TetdGlQqfTXNVN0gGRta-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TetdGlQqfTXNVN0gGRta-6" value="учет платежей /&lt;br&gt;кадровый учет /&lt;br&gt;начисление зарплаты" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="277" y="160" width="117" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="hhhUJLneU_6NZ8Vs4WoK-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="TetdGlQqfTXNVN0gGRta-7" target="jIcI3LoHQ-552VM0ZVMJ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TetdGlQqfTXNVN0gGRta-7" value="1С Бухгалтерия" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="599" y="198.5" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TetdGlQqfTXNVN0gGRta-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" parent="1" source="TetdGlQqfTXNVN0gGRta-3" target="TetdGlQqfTXNVN0gGRta-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TetdGlQqfTXNVN0gGRta-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1.01;entryY=0.64;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="TetdGlQqfTXNVN0gGRta-6" target="TetdGlQqfTXNVN0gGRta-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jIcI3LoHQ-552VM0ZVMJ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" parent="1" source="jIcI3LoHQ-552VM0ZVMJ-2" target="TetdGlQqfTXNVN0gGRta-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jIcI3LoHQ-552VM0ZVMJ-2" value="Дешифрование данных" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="446.5" y="238.5" width="95" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="jIcI3LoHQ-552VM0ZVMJ-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="TetdGlQqfTXNVN0gGRta-6" target="jIcI3LoHQ-552VM0ZVMJ-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="377" y="177" as="sourcePoint" />
+            <mxPoint x="617" y="209" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jIcI3LoHQ-552VM0ZVMJ-1" value="Шифрование данных" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="449" y="108.5" width="90" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
